@@ -1,6 +1,6 @@
 # 🚀 gqc20.github.io — Portafolio Personal
 
-Portafolio de proyectos de **Gonzalo Quintas C.** — Data & AI Engineer.
+Portafolio de proyectos de **Gustavo Quispe C.** — Data & AI Engineer.
 
 Desplegado en: **[gqc20.github.io](https://gqc20.github.io)**
 
