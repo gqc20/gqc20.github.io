@@ -1,0 +1,13 @@
+# Portfolio — gqc20.github.io
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+
+# Node (if ever added)
+node_modules/
